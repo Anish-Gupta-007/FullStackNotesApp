@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const instence = axios.create({
-  baseURL: "http://localhost:4000",
+  baseURL: "https://fullstacknotesapp.onrender.com",
   headers: {
     "Content-Type": "application/json",
   },

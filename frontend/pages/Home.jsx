@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import SideBar from "../components/sideBar";
+import SideBar from "../components/SideBar";
 import NavBar from "../components/NavBar";
 import Notes from "../components/Notes";
 import NoteModal from "../components/NoteModal";
